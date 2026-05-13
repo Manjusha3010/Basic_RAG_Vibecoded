@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+langchain
+langchain-community
+langchain-text-splitters
+chromadb
+groq
+pypdf
+docx2txt
+unstructured
+openpyxl
+python-dotenv
